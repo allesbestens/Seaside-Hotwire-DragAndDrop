@@ -113,8 +113,8 @@ Package names start with `Seaside-Hotwire-DragAndDrop-`.
 ## Tested
 
 - 19 SUnit tests
-- installation through the baseline into a fresh Pharo 13 image (from a local copy of this
-  repository), then tests and demo start
+- installation from GitHub with the command above into a fresh Pharo 13 image, then tests and
+  demo start
 - Chrome, real mouse drags, two windows: add, move, remove, task board, a foreign group is
   ignored, a new playlist is a drop target immediately
 - sorting with real mouse drags: title to the top, insert at a position, entry into another
