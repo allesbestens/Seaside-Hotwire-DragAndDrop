@@ -4,6 +4,10 @@ Drag and drop for Seaside using Turbo, Stimulus and WebSocket, without jQuery. T
 inspired by [turbo-drag-and-drop](https://github.com/aviflombaum/turbo-drag-and-drop) (Rails).
 Developed and tested with Seaside 3.6.0 on Pharo 13.
 
+![Two browser windows side by side: titles are dragged into playlists, sorted, moved and the playlists reordered; the second window follows immediately](docs/demo.gif)
+
+*The demo (German user interface) in two windows: dragging happens on the left, the right one follows via WebSocket.*
+
 The library (`Core`) and its tests are documented in English. The demo (`Showcase`) has a
 German user interface and German comments.
 
