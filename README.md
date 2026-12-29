@@ -19,7 +19,7 @@ Metacello new
 ```
 
 This loads Seaside 3.6.0 (Core, Zinc, Hotwired, WebSocket) as well. Use `load: 'Core'` for the
-library only; the other groups are `Tests` and `Showcase`.
+library only; the other groups are `Tests`, `Showcase` and `Goodie` (see below).
 
 ## Demo
 
@@ -131,6 +131,16 @@ browser to keep the files for 30 minutes.
 - keyboard operation (HTML5 drag and drop offers none)
 - authentication, database, load test: the data lives in memory only
 - `HWDPusher` sends inside a mutex: a very slow client delays all others
+
+## Goodie: Seaside-Hotwire-Showcase
+
+The package `Seaside-Hotwire-Showcase` (classes `HW*`) is included **as a goodie, only for
+looking around**. It is **not needed for drag and drop**: nothing in this library depends on it,
+and it is not loaded by default. It shows more of Hotwire and WebSockets under Seaside (live
+data, poll, chat, Turbo frames and morphing) and is written in German.
+
+Load it with `load: 'Goodie'`, then `HWShowcase start`. Details:
+[Seaside-Hotwire-Showcase.md](Seaside-Hotwire-Showcase.md).
 
 ## License
 
